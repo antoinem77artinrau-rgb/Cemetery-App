@@ -1,9 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Every page reads fresh data from the database on each visit. That is the
+  // simplest model for a small records app, so the newer caching features are off.
+  cacheComponents: false,
   turbopack: {
     rules: {
       "*.css": {
